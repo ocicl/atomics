@@ -4,6 +4,6 @@ This is a library for access to atomic operation primitives such as compare-and-
 
 |---------+---------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/atomics.git |
-| commit  | 1caed1a                                     |
+| commit  | c3c04ad                                     |
 | systems | atomics                                     |
 |---------+---------------------------------------------| 
